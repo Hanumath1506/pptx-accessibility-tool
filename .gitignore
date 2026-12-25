@@ -1,0 +1,8 @@
+# private: API key, picture descriptions, results
+gemini_key.txt
+alt_text_library.json
+ACC_*
+__pycache__/
+alt_text_answers*.json
+*.pptx
+*.zip
